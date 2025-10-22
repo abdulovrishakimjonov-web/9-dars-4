@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- header start -->
+    <header class="mb-15">
+        <div class="bg-[#F0F2F5] mb-6">
+        <div class="container flex justify-between p-1">
+                <ul class="flex gap-3">
+                    <a class="text-[14px] font-light" href=""><i class="fa-thin fa-location-dot"></i>Shahar:</a>
+                    <a class="text-[14px] underline font-medium" href="">Toshkent</a>
+                    <a class="text-[14px] font-medium" href="">Topshirish punktlari</a>
+                </ul>
+                <ul class="flex gap-5">
+                    <a class="text-[#7000FF] text-[14px] font-medium" href="">Uzumda soting</a>
+                    <a class="text-[#4D4F59] text-[14px] font-medium" href="">Savol-javoblar</a>
+                    <a class="text-[#4D4F59] text-[14px] font-medium" href="">Buyurtmalarim</a>
+                    <p class="text-[14px] flex items-center gap-1 "><img src="./img/SVG.svg" alt="">Оʻzbekcha</p>
+                </ul>
+            </div>
+        </div>
+        <div class="mb-5">
+        <div class="container flex items-center justify-between">
+            <div class="flex gap-7">
+                <img src="./img/Link.svg" alt="">
+            <button class="w-[120px] rounded-sm bg-[#E5E5FF] text-[#7000FF] text-[14px] font-medium flex justify-center items-center gap-1 p-3 hover:bg-violet-300 cursor-pointer"><img src="./img/Background+Border.svg" alt="">Katalog</button>
+            </div>
+            <div class="flex items-center w-full lg:w-[600px] max-w-2xl">
+                    <div class="relative flex-1">
+                        <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        </svg>
+                        <input type="text" placeholder="Mahsulotlar va turkumlar izlash" class="w-full pl-10 pr-4 py-2 md:py-3 border border-gray-300 rounded-l-lg focus:outline-none focus:border-violet-500"/>
+                    </div>
+                <button class="bg-[#7000FF] text-white px-4 md:px-8 py-2 md:py-3 rounded-r-lg hover:bg-violet-500 transition font-medium text-sm md:text-base border-1">send</button>
+            </div>
+            <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href=""><i class="fa-regular fa-user"></i>Kirish</a>
+            <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href=""><i class="fa-regular fa-fire"></i>Saralangan</a>
+            <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href=""><i class="fa-solid fa-truck"></i>Savat</a>
+        </div>
+        </div>
+        <div class="container flex items-center justify-between">
+            <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href=""><img src="./img/bts.png.svg" alt="">Maktab bozori</a>
+            <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href=""><img src="./img/%D0%A7%D0%B8%D0%BB%D0%BB%D1%8F.png.svg" alt="">Yozgi savdo</a>
+            <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href=""><img src="./img/school-2.png.svg" alt="">Kanselyariya</a>
+            <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href=""><img src="./img/nasiya_fc.png.svg" alt="">Nasiya</a>
+
+            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Elektronika</a>
+            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Maishiy texnika</a>
+            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Kiyim</a>
+            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Poyabzallar</a>
+            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Aksessuarlar</a>
+            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Goʻzallik va parvarish</a>
+            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Salomatlik</a>
+            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Yana</a>
+        </div>
+    </header>
+    <!-- header end -->
+    
+    <!-- 1 section  stat-->
+     <section>
+        <div class="container">
+              <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./img/851df94bd8b81d822c33f10f05170ee0234dcc1a.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/abb9b828715613eca153935e212b47eee044eb50.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/5421125bcb768c50f5d74b4718d816b218b748a6.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/22bec4a750c4ced4959bbe6de988a50a9e7699a6.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/3505552713f84a4346581196d3f6a1e0535fc4b9.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/49ce7bf57bbc69bc3c4a621ef1ab17f37468e279.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/ea50ed97063392d9ebafef244d21dbc5843ee297.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/bbadb9c01b10f20ccc0c91c2077951edc1969d28.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/f76140a869a678b93103ba416b6abeb6f41b0985.jpg" alt=""></div>
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        </div>
+     </section>
+
+     <script>
+    var swiper = new Swiper(".mySwiper", {
+      cssMode: true,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      pagination: {
+        el: ".swiper-pagination",
+      },
+      mousewheel: true,
+      keyboard: true,
+    });
+  </script>
+
+  <!-- 3 secion start -->
+   <section>
+    <div class="container">
+      <div class="imge" id="user" ></div>
+      <div></div>
+    </div>
+   </section>
+
+    <script src="./ain.js"></script>
+</body>
+</html>
