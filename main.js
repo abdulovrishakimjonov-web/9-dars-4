@@ -114,3 +114,31 @@
     }
 
     getProducts();
+    // end
+
+     const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuSidebar = document.getElementById('menuSidebar');
+        const closeMenu = document.getElementById('closeMenu');
+
+        function openMenu() {
+            mobileMenu.classList.remove('hidden');
+            setTimeout(() => {
+                menuSidebar.classList.remove('translate-x-full');
+            }, 10);
+        }
+
+        function closeMenuFunc() {
+            menuSidebar.classList.add('translate-x-full');
+            setTimeout(() => {
+                mobileMenu.classList.add('hidden');
+            }, 300);
+        }
+
+        menuBtn.addEventListener('click', openMenu);
+        closeMenu.addEventListener('click', closeMenuFunc);
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) {
+                closeMenuFunc();
+            }
+        });

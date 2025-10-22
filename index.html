@@ -11,57 +11,155 @@
 </head>
 <body class="bg-gray-100">
     <!-- header start -->
-    <header class="mb-15">
+      <header class="mb-15">
         <div class="bg-[#F0F2F5] mb-6">
-        <div class="container flex justify-between p-1">
-                <ul class="flex gap-3">
-                    <a class="text-[14px] font-light" href=""><i class="fa-thin fa-location-dot"></i>Shahar:</a>
-                    <a class="text-[14px] underline font-medium" href="">Toshkent</a>
-                    <a class="text-[14px] font-medium" href="">Topshirish punktlari</a>
-                </ul>
-                <ul class="flex gap-5">
-                    <a class="text-[#7000FF] text-[14px] font-medium" href="">Uzumda soting</a>
-                    <a class="text-[#4D4F59] text-[14px] font-medium" href="">Savol-javoblar</a>
-                    <a class="text-[#4D4F59] text-[14px] font-medium" href="">Buyurtmalarim</a>
-                    <p class="text-[14px] flex items-center gap-1 "><img src="./img/SVG.svg" alt="">Оʻzbekcha</p>
-                </ul>
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row justify-between items-center p-2 gap-3">
+                    <ul class="flex flex-wrap gap-3 items-center justify-center md:justify-start">
+                        <a class="text-[14px] font-light" href=""><i class="fa-thin fa-location-dot"></i> Shahar:</a>
+                        <a class="text-[14px] underline font-medium" href="">Toshkent</a>
+                        <a class="text-[14px] font-medium" href="">Topshirish punktlari</a>
+                    </ul>
+                    <ul class="flex flex-wrap gap-3 md:gap-5 items-center justify-center md:justify-end">
+                        <a class="text-[#7000FF] text-[14px] font-medium" href="">Uzumda soting</a>
+                        <a class="text-[#4D4F59] text-[14px] font-medium" href="">Savol-javoblar</a>
+                        <a class="text-[#4D4F59] text-[14px] font-medium" href="">Buyurtmalarim</a>
+                        <p class="text-[14px] flex items-center gap-1"><img src="./img/SVG.svg" alt="">Оʻzbekcha</p>
+                    </ul>
+                </div>
             </div>
         </div>
         <div class="mb-5">
-        <div class="container flex items-center justify-between">
-            <div class="flex gap-7">
-                <img src="./img/Link.svg" alt="">
-            <button class="w-[120px] rounded-sm bg-[#E5E5FF] text-[#7000FF] text-[14px] font-medium flex justify-center items-center gap-1 p-3 hover:bg-violet-300 cursor-pointer"><img src="./img/Background+Border.svg" alt="">Katalog</button>
-            </div>
-            <div class="flex items-center w-full lg:w-[600px] max-w-2xl">
-                    <div class="relative flex-1">
-                        <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        </svg>
-                        <input type="text" placeholder="Mahsulotlar va turkumlar izlash" class="w-full pl-10 pr-4 py-2 md:py-3 border border-gray-300 rounded-l-lg focus:outline-none focus:border-violet-500"/>
+            <div class="container mx-auto px-4">
+                <div class="flex items-center justify-between gap-4">
+                    <div class="flex gap-3 md:gap-7 items-center">
+                        <img src="./img/Link.svg" alt="Logo" class="h-8 md:h-auto">
+                        <button class="hidden md:flex w-[120px] rounded-sm bg-[#E5E5FF] text-[#7000FF] text-[14px] font-medium justify-center items-center gap-1 p-3 hover:bg-violet-300 cursor-pointer">
+                            <img src="./img/Background+Border.svg" alt="">Katalog
+                        </button>
                     </div>
-                <button class="bg-[#7000FF] text-white px-4 md:px-8 py-2 md:py-3 rounded-r-lg hover:bg-violet-500 transition font-medium text-sm md:text-base border-1">send</button>
+                    <div class="hidden lg:flex items-center flex-1 max-w-2xl mx-4">
+                        <div class="relative flex-1">
+                            <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                            <input type="text" placeholder="Mahsulotlar va turkumlar izlash" class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-l-lg focus:outline-none focus:border-violet-500"/>
+                        </div>
+                        <button class="bg-[#7000FF] text-white px-8 py-3 rounded-r-lg hover:bg-violet-500 transition font-medium text-base">Qidirish</button>
+                    </div>
+                    <div class="hidden md:flex items-center gap-4 lg:gap-6">
+                        <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href="">
+                            <i class="fa-regular fa-user"></i>
+                            <span class="hidden lg:inline">Kirish</span>
+                        </a>
+                        <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href="">
+                            <i class="fa-regular fa-heart"></i>
+                            <span class="hidden lg:inline">Saralangan</span>
+                        </a>
+                        <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href="">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="hidden lg:inline">Savat</span>
+                        </a>
+                    </div>
+                    <button id="menuBtn" class="md:hidden text-2xl text-zinc-700">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+                <div class="lg:hidden mt-4">
+                    <div class="flex items-center">
+                        <div class="relative flex-1">
+                            <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                            <input type="text" placeholder="Qidirish" class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-l-lg focus:outline-none focus:border-violet-500"/>
+                        </div>
+                        <button class="bg-[#7000FF] text-white px-4 py-2 rounded-r-lg hover:bg-violet-500 transition">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
             </div>
-            <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href=""><i class="fa-regular fa-user"></i>Kirish</a>
-            <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href=""><i class="fa-regular fa-fire"></i>Saralangan</a>
-            <a class="text-[14px] font-medium flex items-center gap-2 hover:text-zinc-500 text-zinc-700" href=""><i class="fa-solid fa-truck"></i>Savat</a>
         </div>
-        </div>
-        <div class="container flex items-center justify-between">
-            <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href=""><img src="./img/bts.png.svg" alt="">Maktab bozori</a>
-            <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href=""><img src="./img/%D0%A7%D0%B8%D0%BB%D0%BB%D1%8F.png.svg" alt="">Yozgi savdo</a>
-            <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href=""><img src="./img/school-2.png.svg" alt="">Kanselyariya</a>
-            <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href=""><img src="./img/nasiya_fc.png.svg" alt="">Nasiya</a>
-
-            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Elektronika</a>
-            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Maishiy texnika</a>
-            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Kiyim</a>
-            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Poyabzallar</a>
-            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Aksessuarlar</a>
-            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Goʻzallik va parvarish</a>
-            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Salomatlik</a>
-            <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Yana</a>
+        <div class="container mx-auto px-4">
+            <nav class="hidden lg:flex items-center justify-between flex-wrap gap-4">
+                <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href="">
+                    <img src="./img/bts.png.svg" alt="">Maktab bozori
+                </a>
+                <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href="">
+                    <img src="./img/%D0%A7%D0%B8%D0%BB%D0%BB%D1%8F.png.svg" alt="">Yozgi savdo
+                </a>
+                <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href="">
+                    <img src="./img/school-2.png.svg" alt="">Kanselyariya
+                </a>
+                <a class="text-[14px] font-medium flex items-center gap-1 hover:text-purple-500" href="">
+                    <img src="./img/nasiya_fc.png.svg" alt="">Nasiya
+                </a>
+                <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Elektronika</a>
+                <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Maishiy texnika</a>
+                <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Kiyim</a>
+                <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Poyabzallar</a>
+                <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Aksessuarlar</a>
+                <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Goʻzallik</a>
+                <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Salomatlik</a>
+                <a class="text-[14px] text-zinc-400 hover:text-violet-400" href="">Yana</a>
+            </nav>
         </div>
     </header>
+    <div id="mobileMenu" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="fixed right-0 top-0 h-full w-80 bg-white shadow-xl transform transition-transform duration-300 translate-x-full" id="menuSidebar">
+            <div class="flex flex-col h-full">
+                <div class="flex justify-between items-center p-4 border-b">
+                    <h2 class="text-xl font-semibold text-zinc-700">Menyu</h2>
+                    <button id="closeMenu" class="text-2xl text-zinc-700">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="flex-1 overflow-y-auto p-4">
+                    <div class="space-y-3 mb-6 pb-6 border-b">
+                        <a class="flex items-center gap-3 text-base font-medium text-zinc-700 hover:text-violet-500 py-2" href="">
+                            <i class="fa-regular fa-user w-6"></i>Kirish
+                        </a>
+                        <a class="flex items-center gap-3 text-base font-medium text-zinc-700 hover:text-violet-500 py-2" href="">
+                            <i class="fa-regular fa-heart w-6"></i>Saralangan
+                        </a>
+                        <a class="flex items-center gap-3 text-base font-medium text-zinc-700 hover:text-violet-500 py-2" href="">
+                            <i class="fa-solid fa-cart-shopping w-6"></i>Savat
+                        </a>
+                    </div>
+                    <button class="w-full mb-6 rounded-sm bg-[#E5E5FF] text-[#7000FF] text-base font-medium flex justify-center items-center gap-2 p-3 hover:bg-violet-300">
+                        <img src="./img/Background+Border.svg" alt="">Katalog
+                    </button>
+                    <div class="space-y-3 mb-6 pb-6 border-b">
+                        <a class="flex items-center gap-2 text-base font-medium hover:text-purple-500 py-2" href="">
+                            <img src="./img/bts.png.svg" alt="" class="w-5">Maktab bozori
+                        </a>
+                        <a class="flex items-center gap-2 text-base font-medium hover:text-purple-500 py-2" href="">
+                            <img src="./img/%D0%A7%D0%B8%D0%BB%D0%BB%D1%8F.png.svg" alt="" class="w-5">Yozgi savdo
+                        </a>
+                        <a class="flex items-center gap-2 text-base font-medium hover:text-purple-500 py-2" href="">
+                            <img src="./img/school-2.png.svg" alt="" class="w-5">Kanselyariya
+                        </a>
+                        <a class="flex items-center gap-2 text-base font-medium hover:text-purple-500 py-2" href="">
+                            <img src="./img/nasiya_fc.png.svg" alt="" class="w-5">Nasiya
+                        </a>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="text-sm font-semibold text-zinc-500 uppercase mb-3">Kategoriyalar</h3>
+                        <a class="block text-base text-zinc-600 hover:text-violet-400 py-2" href="">Elektronika</a>
+                        <a class="block text-base text-zinc-600 hover:text-violet-400 py-2" href="">Maishiy texnika</a>
+                        <a class="block text-base text-zinc-600 hover:text-violet-400 py-2" href="">Kiyim</a>
+                        <a class="block text-base text-zinc-600 hover:text-violet-400 py-2" href="">Poyabzallar</a>
+                        <a class="block text-base text-zinc-600 hover:text-violet-400 py-2" href="">Aksessuarlar</a>
+                        <a class="block text-base text-zinc-600 hover:text-violet-400 py-2" href="">Goʻzallik va parvarish</a>
+                        <a class="block text-base text-zinc-600 hover:text-violet-400 py-2" href="">Salomatlik</a>
+                        <a class="block text-base text-zinc-600 hover:text-violet-400 py-2" href="">Yana</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
     <!-- header end -->
     
     <!-- 1 section  stat-->
@@ -102,15 +200,16 @@
       keyboard: true,
     });
   </script>
+  <!-- setion end -->
   
-  
+  <!-- start -->
   <div class="max-w-[1200px] mx-auto py-10 px-6">
     <h1 class="text-2xl font-bold mb-6">Mahsulotlar</h1>
     <div id="productContainer" class="grid grid-cols-2 md:grid-cols-4 gap-6"></div>
   </div>
-  <!--  -->
+  <!--end  -->
   
-
+<!-- section start -->
        <section class="mb-10">
         <div class="container">
               <div class="swiper mySwiper">
@@ -148,40 +247,42 @@
       keyboard: true,
     });
   </script>
+  <!-- setion end -->
 
   <!-- footer -->
-   <footer>
-    <div class="container">
-     <div class="flex justify-between mb-3">
-      <div class="flex flex-col gap-3">
-        <b class="text-[14px] font-medium">Biz haqimizda</b>
-        <a class="text-[12px] text-neutral-500" href="">Topshirish punktlari</a>
-        <a class="text-[12px] text-neutral-500" href="">Vakansiyalar</a>
-      </div>
-       <div class="flex flex-col gap-3">
-        <b class="text-[14px] font-medium">Foydalanuvchilarga</b>
-        <a class="text-[12px] text-neutral-500" href="">Biz bilan bogʻlanish</a>
-        <a class="text-[12px] text-neutral-500" href="">Savol-Javob</a>
-      </div>
-       <div class="flex flex-col gap-3">
-        <b class="text-[14px] font-medium">Tadbirkorlarga</b>
-        <a class="text-[12px] text-white" href="">Topshirish punktlari</a>
-        <a class="text-[12px] text-neutral-500" href="">Sotuvchi kabinetiga kirish</a>
-      </div>
-       <div class="flex flex-col gap-3 items-center">
-        <b class="text-[14px] font-medium">Ilovani yuklab olish</b>
-        <a class="text-[12px] flex items-center gap-3" href="">AppStore <img src="./img/SVG.jpg" alt="">Google Play</a>
-        <a class="text-[12px] text-neutral-500" href="">Uzum ijtimoiy tarmoqlarda</a>
-        <img src="./img/Link.svg" alt="">
-      </div>
-     </div>
-     <div class="w-full h-0.5 bg-zinc-300 mb-2"></div>
-     <p class="text-[14px] font-medium">Maxfiylik kelishuvi Foydalanuvchi kelishuvi <span class="text-[11px] text-stone-500">«2024© XK MCHJ «UZUM MARKET». STIR 309376127. Barcha huquqlar himoyalangan»</span></p>
-    </div>
-   </footer>
-
-  
-
+ <footer>
+        <div class="container mx-auto px-4 py-8">
+            <div class="flex flex-col md:flex-row md:justify-between gap-6 md:gap-3 mb-6 md:mb-3">
+                <div class="flex flex-col gap-3">
+                    <b class="text-[14px] font-medium">Biz haqimizda</b>
+                    <a class="text-[12px] text-neutral-500" href="">Topshirish punktlari</a>
+                    <a class="text-[12px] text-neutral-500" href="">Vakansiyalar</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <b class="text-[14px] font-medium">Foydalanuvchilarga</b>
+                    <a class="text-[12px] text-neutral-500" href="">Biz bilan bogʻlanish</a>
+                    <a class="text-[12px] text-neutral-500" href="">Savol-Javob</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <b class="text-[14px] font-medium">Tadbirkorlarga</b>
+                    <a class="text-[12px] text-white" href="">Topshirish punktlari</a>
+                    <a class="text-[12px] text-neutral-500" href="">Sotuvchi kabinetiga kirish</a>
+                </div>
+                <div class="flex flex-col gap-3 items-start md:items-center">
+                    <b class="text-[14px] font-medium">Ilovani yuklab olish</b>
+                    <a class="text-[12px] flex items-center gap-3" href="">AppStore <img src="./img/SVG.jpg" alt="">Google Play</a>
+                    <a class="text-[12px] text-neutral-500" href="">Uzum ijtimoiy tarmoqlarda</a>
+                    <img src="./img/Link.svg" alt="">
+                </div>
+            </div>
+            <div class="w-full h-0.5 bg-zinc-300 mb-4 md:mb-2"></div>
+            <p class="text-[14px] font-medium flex flex-col md:flex-row md:items-center gap-2">
+                <span>Maxfiylik kelishuvi Foydalanuvchi kelishuvi</span>
+                <span class="text-[11px] text-stone-500">«2024© XK MCHJ «UZUM MARKET». STIR 309376127. Barcha huquqlar himoyalangan»</span>
+            </p>
+        </div>
+    </footer>
+    <!-- footer end -->
     <script src="./main.js"></script>
 </body>
 </html>
