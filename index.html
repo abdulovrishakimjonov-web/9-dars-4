@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-<body>
+<body class="bg-gray-100">
     <!-- header start -->
     <header class="mb-15">
         <div class="bg-[#F0F2F5] mb-6">
@@ -102,15 +102,86 @@
       keyboard: true,
     });
   </script>
+  
+  
+  <div class="max-w-[1200px] mx-auto py-10 px-6">
+    <h1 class="text-2xl font-bold mb-6">Mahsulotlar</h1>
+    <div id="productContainer" class="grid grid-cols-2 md:grid-cols-4 gap-6"></div>
+  </div>
+  <!--  -->
+  
 
-  <!-- 3 secion start -->
-   <section>
-    <div class="container">
-      <div class="imge" id="user" ></div>
-      <div></div>
+       <section class="mb-10">
+        <div class="container">
+              <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./img/851df94bd8b81d822c33f10f05170ee0234dcc1a.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/abb9b828715613eca153935e212b47eee044eb50.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/5421125bcb768c50f5d74b4718d816b218b748a6.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/22bec4a750c4ced4959bbe6de988a50a9e7699a6.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/3505552713f84a4346581196d3f6a1e0535fc4b9.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/49ce7bf57bbc69bc3c4a621ef1ab17f37468e279.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/ea50ed97063392d9ebafef244d21dbc5843ee297.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/bbadb9c01b10f20ccc0c91c2077951edc1969d28.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="./img/f76140a869a678b93103ba416b6abeb6f41b0985.jpg" alt=""></div>
     </div>
-   </section>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
 
-    <script src="./ain.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        </div>
+     </section>
+
+     <script>
+    var swiper = new Swiper(".mySwiper", {
+      cssMode: true,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      pagination: {
+        el: ".swiper-pagination",
+      },
+      mousewheel: true,
+      keyboard: true,
+    });
+  </script>
+
+  <!-- footer -->
+   <footer>
+    <div class="container">
+     <div class="flex justify-between mb-3">
+      <div class="flex flex-col gap-3">
+        <b class="text-[14px] font-medium">Biz haqimizda</b>
+        <a class="text-[12px] text-neutral-500" href="">Topshirish punktlari</a>
+        <a class="text-[12px] text-neutral-500" href="">Vakansiyalar</a>
+      </div>
+       <div class="flex flex-col gap-3">
+        <b class="text-[14px] font-medium">Foydalanuvchilarga</b>
+        <a class="text-[12px] text-neutral-500" href="">Biz bilan bogʻlanish</a>
+        <a class="text-[12px] text-neutral-500" href="">Savol-Javob</a>
+      </div>
+       <div class="flex flex-col gap-3">
+        <b class="text-[14px] font-medium">Tadbirkorlarga</b>
+        <a class="text-[12px] text-white" href="">Topshirish punktlari</a>
+        <a class="text-[12px] text-neutral-500" href="">Sotuvchi kabinetiga kirish</a>
+      </div>
+       <div class="flex flex-col gap-3 items-center">
+        <b class="text-[14px] font-medium">Ilovani yuklab olish</b>
+        <a class="text-[12px] flex items-center gap-3" href="">AppStore <img src="./img/SVG.jpg" alt="">Google Play</a>
+        <a class="text-[12px] text-neutral-500" href="">Uzum ijtimoiy tarmoqlarda</a>
+        <img src="./img/Link.svg" alt="">
+      </div>
+     </div>
+     <div class="w-full h-0.5 bg-zinc-300 mb-2"></div>
+     <p class="text-[14px] font-medium">Maxfiylik kelishuvi Foydalanuvchi kelishuvi <span class="text-[11px] text-stone-500">«2024© XK MCHJ «UZUM MARKET». STIR 309376127. Barcha huquqlar himoyalangan»</span></p>
+    </div>
+   </footer>
+
+  
+
+    <script src="./main.js"></script>
 </body>
 </html>
